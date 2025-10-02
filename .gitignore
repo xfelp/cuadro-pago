@@ -1,0 +1,17 @@
+# Binarios/artefactos
+cae
+cuadro-pago
+*.o
+*.out
+*.obj
+*.exe
+
+# Salidas de ejecución
+salida.txt
+rechazados.txt
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
